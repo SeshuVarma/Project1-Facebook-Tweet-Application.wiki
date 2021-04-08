@@ -13,3 +13,5 @@ This application will list the tweets of the user in tweet page. The functionali
 2. Users can send messages to their friends privately using this application.
 3. In the friends page of the application, a list of friends who tweeted will be present.
 4. In addition to all these implementations, a user has another option of viewing the most viewed friends tweets.
+
+![](https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/Facebook%20Tweet%20Application.jpeg)
