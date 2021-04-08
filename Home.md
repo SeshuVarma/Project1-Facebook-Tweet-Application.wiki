@@ -18,10 +18,10 @@ This application will list the tweets of the user in tweet page. The functionali
 ![](https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/Facebook%20Tweet%20Application.jpeg)
 
 ### Tweet Page:
-https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/WhatsApp%20Image%202021-04-08%20at%2011.30.22%20AM.jpeg
+![](https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/WhatsApp%20Image%202021-04-08%20at%2011.30.22%20AM.jpeg)
 
 ### Tweet Friends:
-https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/tweet2.%20(2).png
+![](https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/tweet2.%20(2).png)
 
 ### Top Tweets:
-https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/WhatsApp%20Image%202021-04-08%20at%2011.33.35%20AM.jpeg
+![](https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/WhatsApp%20Image%202021-04-08%20at%2011.33.35%20AM.jpeg)
