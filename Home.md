@@ -1,7 +1,12 @@
 ### Introduction: 
 This facebook tweet application is developed using facebook API's and Google data store.
 
-### Functionalities implemented: 
+### Implementation:
+
+1. Using facebook Javascript SDK API to enable login and post on timeline/message a tweet to friend.
+2. Using GAE datastore API to store all tweets in GAE.
+
+### Functionalities: 
 This application will list the tweets of the user in tweet page. The functionalities implemented here are:
 
 1. A user will have an option to create and delete tweets. When a tweet is created it gets posted on the tweet page.
