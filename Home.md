@@ -1,4 +1,4 @@
-# Introduction:
+###  Introduction:
 This facebook tweet application is developed using facebook API's and Google data store.
 
 This application will list the tweets of the user in tweet page. The functionalities implemented here are:
