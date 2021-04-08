@@ -14,4 +14,14 @@ This application will list the tweets of the user in tweet page. The functionali
 3. In the friends page of the application, a list of friends who tweeted will be present.
 4. In addition to all these implementations, a user has another option of viewing the most viewed friends tweets.
 
+### Home:
 ![](https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/Facebook%20Tweet%20Application.jpeg)
+
+### Tweet Page:
+https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/WhatsApp%20Image%202021-04-08%20at%2011.30.22%20AM.jpeg
+
+### Tweet Friends:
+https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/tweet2.%20(2).png
+
+### Top Tweets:
+https://github.com/SeshuVarma/Project1-Facebook-Tweet-Application/blob/main/WhatsApp%20Image%202021-04-08%20at%2011.33.35%20AM.jpeg
